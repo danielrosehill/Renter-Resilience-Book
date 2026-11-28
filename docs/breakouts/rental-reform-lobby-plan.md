@@ -28,10 +28,9 @@ Tagging convention: "(stated mm:ss)" means Daniel said it. "(proposal)" means it
 
 **The generational gulf.** He says there is "a huge generational gulf in Israel between older families who bought a lot of property when it was cheap and handed it down", that gifting a relative a flat at marriage is common, and that such people "might think renting is for poor people", whereas he thinks "it makes people poorer" (stated 94:58). He says "I don't think most Israelis know how bad the rental market is" (stated 94:58). He also describes a mover and a municipal caseworker, "maybe in their 40s or 50s", telling him to try to buy a flat (stated 32:47).
 
-**His view on existing reforms.** Two separate things appear in the note and should not be merged.
+**His view on existing reforms.**
 
 - On rental law: he says "there was an attempt to raise the issue", that anyone renting without paying a broker fee finds "the law is not worth the paper it was written on", and that the attempt "failed so gratuitously, and no one said, 'Oh, that didn't work, we should try again'" (stated 94:58). He also says "The rental law failed, and no one, it seems, is doing anything or has any plan to push a meaningful reform through" (stated 39:09). He does not name the law or give a year.
-- On Sir Ronald Cohen: he says "I worked for Sir Ronald Cohen for a number of years," that Cohen "has articulated well the idea that the current dynamics can't go on any longer, that the fundamental contract is broken," and "I don't think he has experienced the actual real-life repercussions of what that means concretely." He then says "I guess I'm more at liberty to say this now that I'm not working for him anymore, I'm not sure the reforms he proposes go anywhere near far enough, or are as radical as they are presented" (stated 45:20). This is Daniel's opinion, as a former employee, of a named public figure. It is not about rental law specifically: in the same passage he says "I'm thinking less in terms of financial reform in the developing world and more about this country that I live in, and much more practical issues of stability" (stated 45:20). The note does not say which Cohen reforms he means or that Cohen has proposed rental reform. Treat it as an opinion to review before any public use (see Risks).
 
 **Other points he made that bear on this.** Language is a barrier in legal matters: Claude is "empowering" because "you're not a fluent speaker" of Hebrew (stated 37:32). He found Facebook groups and the municipality time-consuming (stated 96:50). He says he is not bankrupt (stated 28:31).
 
@@ -89,21 +88,7 @@ Nothing here has been checked. The note gives no law names, years or section num
 - His words about people are strong: he says he does "not want to use the word slumlord, but I do want to use the word slumlord" (stated 19:41), and calls agent fees an "illegal scheme" (stated 25:26) and a deposit loss "theft" (stated 34:49). These are opinions or unverified legal claims. Do not publish them as fact (proposal).
 - The recorded landlord conversation. He says he has it "on tape" (stated 19:41). Check the law and take advice before using or quoting it (proposal).
 - Third-party legality claim. The landlord is said to have accused the upstairs neighbour of building illegally (stated 18:10). Do not repeat this as fact about the neighbour (proposal).
-- The Ronald Cohen remark. He is a named public person and a former employer, and Daniel himself notes he is "more at liberty" now (stated 45:20). It is opinion, and it is not specifically about rental law. Before publication, review it with the exact quote, keep it attributed as his opinion, and consider whether it adds anything to a rental campaign (proposal).
 - Retaliation against Daniel as a current tenant, if he is identifiable (proposal).
 - Transcript accuracy. The cleaned text was model-edited. Check quotes and figures against the audio first (proposal).
 - Scope creep: a lobby is a different project from the book (proposal; he has not said they merge).
 - Personal exposure and legal advice: collecting renters' stories involves personal data, so a privacy and consent approach is needed (proposal).
-
-## Open questions for Daniel
-
-1. Is this a real intention, a book chapter, or only a thought for now? Do you want to lead it, join an existing group, or just contribute your story?
-2. Do you want to name your own dispute publicly, or keep it anonymous and general?
-3. Which problems matter most to you, so the first demands can be two or three, not ten? In particular, which is the priority: agent fees, no-reason lease ends, retaliation, habitability, deposits?
-4. Which "rental law" and "attempt at reform" do you mean at 39:09 and 94:58? Is it the 2017 Fair Rental Law amendment, or something else?
-5. What did you mean by "the reforms he proposes" about Sir Ronald Cohen at 45:20: his reforms in general, or something about housing? Should that remark appear in any campaign material at all?
-6. Do you still have the recording of the landlord (19:41) and the legal advice you received (23:16)? Do you want to pursue the leak case, and has it reached any outcome?
-7. Did you ever get the first-summer deposit back, and what happened to the last deposit (29:35, 34:49)?
-8. Should the story-collection effort be in English, Hebrew, or both, and where should it live (the book's site or a separate one)?
-9. Does a Hebrew speaker, lawyer or an existing renters' group already help, given your point about language and legal matters (37:32)?
-10. Is the note's "retaliatory end of lease" at 31:26 your reading or a legal finding?

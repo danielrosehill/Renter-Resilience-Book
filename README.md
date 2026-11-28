@@ -21,7 +21,7 @@ renting in Israel (2015 to 2026), including two forced moves in about three year
 
 | Outcome | File |
 |---|---|
-| The book: premise, proposed titles, four-part outline, open questions | [`docs/breakouts/book-plan.md`](docs/breakouts/book-plan.md) |
+| The book: premise, proposed titles, four-part outline | [`docs/breakouts/book-plan.md`](docs/breakouts/book-plan.md) |
 | The account: the full rental history and timeline, 2015 to 2026 | [`docs/breakouts/rental-account.md`](docs/breakouts/rental-account.md) |
 | Rental reform: a renters' rights lobby plan for Israel (floated, not decided) | [`docs/breakouts/rental-reform-lobby-plan.md`](docs/breakouts/rental-reform-lobby-plan.md) |
 | Move readiness: the standing runbook, periodic run-through and notice-day plan | [`docs/breakouts/move-readiness-runbook.md`](docs/breakouts/move-readiness-runbook.md) |

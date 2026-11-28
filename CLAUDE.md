@@ -14,9 +14,13 @@ Status 2026-11-28: planning, no chapters written.
 ## Rules
 - Public repo. Daniel cleared his wife's and son's names (Hannah, Ezra) for publication (voice note 00:30).
 - Do not name landlords, agents, neighbours or the municipality worker. No street addresses in public files.
-  Naming Sir Ronald Cohen and Daniel's view of his reforms (voice note 45:20) is cleared for publication (Daniel, 2026-11-28).
+  Sir Ronald Cohen is **not** mentioned in the book (Daniel, 2026-11-28: the mention in the note was context only).
+  The note and transcripts stay as they are.
+- The landlord's conduct and the recorded visit can go in print (Daniel, 2026-11-28).
+- Questions for Daniel never go in public files. They go in `private/open-questions.md`, which is gitignored.
+  That file is local to this clone only.
 - Hardware detail lives in `danielrosehill/warehouse-apartment`. Link to it; don't duplicate it.
 - Lease dates and other facts Daniel said to take from his old contract (voice note 15:59) are still to verify.
-  See `docs/breakouts/rental-account.md` § Gaps.
+  See `private/open-questions.md`.
 - Audio over 100 MB can't go in Git. The lossless master (FLAC, 246 MB) is on Hugging Face as
   `danielrosehill/Annotated-Voice-Notes` sample `avn-0002`.
