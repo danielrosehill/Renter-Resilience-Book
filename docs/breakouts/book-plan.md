@@ -12,7 +12,7 @@ Stated by Daniel:
 - Treat the rental market as the beast it is: "take this shitty rental market and treat it like the shitty beast that it is. Meaning it's going to crush people" (stated 77:05).
 - The response is logistics discipline inside a private home: "the most crazy efficient logistics operation inside a private home", with the flexibility "you'd normally associate only with professional logisticians or forward-deployed IT teams" (stated 77:05).
 - Being decluttered is not enough. You know where everything is, you have a plan for move-out day, you are ready when it happens, you have money saved for the move, and you know your van options, what your licence covers and the maximum weight (stated 77:05).
-- The goal is to be "location-resilient without becoming a minimalist" (stated 77:05, 78:51 in the outline). He does not want it to be only about renting, because owners can default on a mortgage or relocate internationally (stated 77:05).
+- The goal is to be "location-resilient without becoming a minimalist" (stated 77:05). He does not want it to be only about renting, because owners can default on a mortgage or relocate internationally (stated 77:05).
 - The middle path: "don't go to either extreme" (stated 79:25). Not the one-frying-pan, under-100-things minimalism of his early 20s in London, and not complacency, meaning living as if the next move will never come (stated 73:44, "I don't want to slide into complacency"). Prepared, resilient, flexible and ready to go "without confining yourself to an unrealistically small amount of possessions" (stated 79:25).
 - It is as much a mental health project as a practical one. The pain is "the lack of control, the lack of agency and the dread of I'm stuck here" (stated 61:04). The aim is that being told "you have a month left on the contract" does not bring the stomach-turning feeling, because there is a runbook (stated 61:04).
 - Readiness must not become a fixation or stop you enjoying where you live (stated 75:17). He calls his own setup "an extreme reaction to an extreme situation" (stated 55:26).
@@ -33,7 +33,7 @@ None stated. These five are proposals only, for Daniel to cut, merge or replace.
 
 Not stated directly. What the note implies:
 
-- Renters in Israel, especially families with a lot of possessions and no relatives nearby (implied by 79:25, 81:24 in the outline, 95:26; the list of who it is for is a proposal).
+- Renters in Israel, especially families with a lot of possessions and no relatives nearby (implied by 79:25 and 94:58; the list of who it is for is a proposal).
 - Anyone who needs location resilience, owners included (stated 77:05).
 - Secondary, proposal: renters elsewhere with weak tenant protection, and policy people and organisers (he says reform "will need to come from organisation among renters", stated 40:17, and "there needs to be a lobby", stated 94:58).
 - Proposal: assume the reader is not a logistics person and not a minimalist, has a partner and probably children, and has limited cash. He says himself that the industrial gear is expensive "more or less everywhere" (stated 91:39), so the book should rank purchases rather than assume a budget.
@@ -173,7 +173,7 @@ The tale of woe is the narrative spine (stated 77:05). Proposal: open each part 
 - Proposal: first person, plain, direct. Keep the anger specific and factual (what was said, what it cost) so it reads as testimony, not rant. Avoid slogans and marketing language.
 - Proposal: hedge the practice, not the grievance. He is the one who chose an "extreme reaction to an extreme situation" (stated 55:26), and the book should say that and let the reader scale it down.
 - Proposal: humour from the gear and the absurdity (the Uline catalogue as "literature", stated 91:39; the 3-dollar levelling strip, stated 87:43), not from mocking people.
-- Proposal: keep landlords, agents, neighbours and officials anonymous and describe behaviour, not identity. Hannah and Ezra may be named (stated 00:30 in the transcript, 00:46). Hannah is an architect (stated 59:19).
+- Proposal: keep landlords, agents, neighbours and officials anonymous and describe behaviour, not identity. Hannah and Ezra may be named (stated 00:46). Hannah is an architect (stated 59:19).
 - Proposal: claims about landlords stay to what he can document. He mentions photos, ProofMode records, a recorded visit and moisture readings (stated 17:24, 19:41, 23:16). Check each against his records before print.
 
 ## 7. Relationship to existing work
@@ -207,7 +207,7 @@ Decided or stated by Daniel:
 - Mental health, agency, dread, runbook (stated 61:04).
 - Practices: Eurobox standard (stated 65:34), inventory (stated 56:18), network documentation (stated 69:32, 71:48), moving equipment (stated 87:43), home office first (stated 84:30), periodic run-throughs (stated 73:44), AI simulation of moving day, offered as "maybe one way" (stated 75:17).
 - Names Hannah and Ezra are fine to publish (stated 00:46).
-- The recording is intentionally public (stated 10:07 region of the transcript, "intentionally public").
+- The recording is intentionally public (stated 10:07).
 
 Inferred or proposed by me (not decided):
 
@@ -226,7 +226,7 @@ Timeline risks to fix before use (proposal): the note says Ezra was "about six m
 
 1. Single book, or one book plus other outputs (blog posts, a site, a lobbying document)? You said "maybe some other outputs" (11:48).
 2. Format and length: print, e-book, web, or all three? Does the book live in this repo as the source?
-3. Audience: Israel-specific, or written so a renter anywhere can use it with local swaps? Is the owner angle (78:51 region) a real reader group or a framing device?
+3. Audience: Israel-specific, or written so a renter anywhere can use it with local swaps? Is the owner angle (77:05) a real reader group or a framing device?
 4. Title: do any of the five work, or is it something else?
 5. How much of the tale of woe goes in: all five episodes (the 2015 toilet, the gifted flat, the leak and termination, the summer self-move, the current flat) or only the last three?
 6. Legal content: do you want a tenancy-law chapter? If so, `the-why.md` covers the mechanics, but someone should check it against current Israeli law and a lawyer. Is the lawyer you consulted willing to review?
