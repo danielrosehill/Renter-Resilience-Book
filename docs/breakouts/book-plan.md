@@ -230,7 +230,7 @@ Timeline risks to fix before use (proposal): the note says Ezra was "about six m
 4. Title: do any of the five work, or is it something else?
 5. How much of the tale of woe goes in: all five episodes (the 2015 toilet, the gifted flat, the leak and termination, the summer self-move, the current flat) or only the last three?
 6. Legal content: do you want a tenancy-law chapter? If so, `the-why.md` covers the mechanics, but someone should check it against current Israeli law and a lawyer. Is the lawyer you consulted willing to review?
-7. Third parties: are you comfortable describing the landlord's conduct and the recorded visit (20:08 "I have this on tape") in print? Do you want a lawyer's read before publication? Same question for naming Sir Ronald Cohen (stated 45:20 to 46:28); the book plan leaves him out until you decide.
+7. Third parties: are you comfortable describing the landlord's conduct and the recorded visit (20:08 "I have this on tape") in print? Do you want a lawyer's read before publication? Naming Sir Ronald Cohen (stated 45:20 to 46:28) is settled: Daniel cleared it on 2026-11-28, so his view of the reforms can go in.
 8. Money: can you share the real cost lines for the last two moves (movers, agent fee, deposits, overlap rent, equipment) so Ch 11 uses actual numbers? What did the Euroboxes and dollies cost in total?
 9. Vans and licence: which vehicles and licence class did you look at, and what did you find? That detail is not in the note.
 10. The network PDF and the move simulation with an AI: are the PDF and the prompts you used available to include (private details removed)?

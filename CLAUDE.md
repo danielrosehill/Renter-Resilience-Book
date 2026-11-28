@@ -14,7 +14,7 @@ Status 2026-11-28: planning, no chapters written.
 ## Rules
 - Public repo. Daniel cleared his wife's and son's names (Hannah, Ezra) for publication (voice note 00:30).
 - Do not name landlords, agents, neighbours or the municipality worker. No street addresses in public files.
-  The book plan leaves Sir Ronald Cohen out until Daniel decides (book-plan open question 7).
+  Naming Sir Ronald Cohen and Daniel's view of his reforms (voice note 45:20) is cleared for publication (Daniel, 2026-11-28).
 - Hardware detail lives in `danielrosehill/warehouse-apartment`. Link to it; don't duplicate it.
 - Lease dates and other facts Daniel said to take from his old contract (voice note 15:59) are still to verify.
   See `docs/breakouts/rental-account.md` § Gaps.
